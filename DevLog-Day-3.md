@@ -1,2 +1,2 @@
-* Updated ReadMe
-* Installed expo-location
+1. Updated ReadMe
+2. Installed expo-location
