@@ -1,0 +1,1 @@
+1. Started researching TestFlight, if I can change my Expo app to allow such hosting, and if I need to revamp my stack
