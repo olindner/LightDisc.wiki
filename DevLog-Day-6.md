@@ -7,3 +7,4 @@
     * And third is probably associating the throwing data to the specific hole
 * Took a little break to learn about SPA vs MPA and also Swift
     * Confirmed not using Swift due to locking only into iOS devices (could be a pivot if unable to deploy Expo in future)
+* Learned about Expo routing
