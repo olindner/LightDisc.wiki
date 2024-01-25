@@ -6,4 +6,4 @@
     * One option is just using local storage (built into React) but this is cleared if the cache or session reset
         * Could add a button to send this data to my email after a session, and then I'll save that/parse it later
     * Another option is using Google Cloud storage to store user profiles and scores (make sure this doesn't bloat/can reset monthly)
-* For now I think I will punt a more robust option to later, and just use local storage for a proof of concept
+* Considering between SQLite and WatermelonDB
