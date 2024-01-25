@@ -14,3 +14,4 @@
 * Installed react-navigation/native-stack using npm
 * Followed instructions to add <NavigationContainer> and <Stack.Navigator> to App
     * Also started splitting up views into separate components that I **need to** break into separate files
+* First successful testing of multiple view navigation using the SPA!
