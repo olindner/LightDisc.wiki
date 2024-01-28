@@ -27,3 +27,5 @@
 * **First successful build of the app on my phone without staying connected to the laptop!**
 * Definitely need to do some debugging to figure out why portions of the app aren't working aka AsyncStorage updating correctly 
 * Most likely will be using **Development** as Archiving method
+  * Can't actually "Distribute App" because of lack of Apple Developer License
+  * Will likely need to directly run build using Xcode directly onto devices in future
