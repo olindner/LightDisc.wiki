@@ -14,3 +14,15 @@
 
 * Ran `npm install @react-native-async-storage/async-storage` to get started
 * Also ran `npm install react-native-device-info`
+* Tried to test the AsyncStorage locally but was forced to fully deploy and build
+* Followed the instructions [here](https://learn.microsoft.com/en-us/xamarin/ios/get-started/installation/device-provisioning/free-provisioning?tabs=macos) and here were the results:
+  * Setting up Xcode user settings wasn't too much of an issue
+  * Tried to `npx expo-cli prebuild` following a different guide but I don't think this helped much
+  * Any time I ran into an issue with errors in the console I would delete package.json and package-lock.json and `sudo npm install`
+  * Had to update my package.json scripts from `expo` to `npx expo-cli` and this likely helped
+    * Being able to run `npx expo-cli run:ios` via `sudo npm run ios -c` (with the cache clear option) was essential for getting the ios folder generated
+  * Once I got the ios folder built I was able to plug in my phone directly to my Macintosh laptop, use Xcode to open the LightDisc ios folder, and build the project (after a decent bit of troubleshooting) successfully 
+  * I also realized I needed to add/update Info.plist and include NSLocation keys to ensure it complied with Apple's standards
+* Once the build was successful I was able to create an Archive using Xcode
+* **First successful build of the app on my phone without staying connected to the laptop!**
+* Definitely need to do some debugging to figure out why portions of the app aren't working aka AsyncStorage updating correctly 
