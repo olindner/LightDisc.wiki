@@ -26,3 +26,4 @@
 * Once the build was successful I was able to create an Archive using Xcode
 * **First successful build of the app on my phone without staying connected to the laptop!**
 * Definitely need to do some debugging to figure out why portions of the app aren't working aka AsyncStorage updating correctly 
+* Most likely will be using **Development** as Archiving method
