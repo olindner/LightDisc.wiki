@@ -4,4 +4,5 @@
   * Also installed via npm
   * Had to edit Podfile in /ios: `:hermes_enabled => false,`
 * Decided the best way to keep global data (score, course, etc) and also update components was using Context and Providers, rather than using props passed back and forth
-  * Refactoring
+  * Tried to set this up, but ran into repeated issues of variables not staying updated and resetting on rerender
+  * Considering switching back to just using AsyncStorage on each page
