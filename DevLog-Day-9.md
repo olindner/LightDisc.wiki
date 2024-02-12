@@ -15,3 +15,5 @@
     {"score": 5, "timestamp": "2023-04-01T12:00:00Z"},
   ]
 }`
+
+* Considering stopping tracking courseId too and just focusing on MVP to simplify
