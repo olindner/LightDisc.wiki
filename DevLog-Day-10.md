@@ -4,3 +4,4 @@
   * useState will cause a rerender of the component whenever the state changes
   * useRef is an alternative if I don't want to trigger this rerender
   * Decided to move DummyData initialization to HomeComponent so I didn't have race condition/async issues
+* Solved another bug issue where CourseData key needs to be explicitly a string, and trying to use a variable in place just serializes the variable name as a string instead??
