@@ -3,3 +3,4 @@
   * Async was not asyncing as I expected it to, learning I need to chain things better
   * useState will cause a rerender of the component whenever the state changes
   * useRef is an alternative if I don't want to trigger this rerender
+  * Decided to move DummyData initialization to HomeComponent so I didn't have race condition/async issues
