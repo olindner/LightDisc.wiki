@@ -6,3 +6,4 @@
   * Decided to move DummyData initialization to HomeComponent so I didn't have race condition/async issues
 * Solved another bug issue where CourseData key needs to be explicitly a string, and trying to use a variable in place just serializes the variable name as a string instead?
 * Cleaned up and tested to make sure recentCourseId was properly getting initialized on component rerender
+* Pushed updated clean(?) working(?) version to git
