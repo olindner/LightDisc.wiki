@@ -4,4 +4,4 @@
 * Started adding method for tracking strokes specific to that hole
 * Needed to update iOS to 17.4 to get simulator working again; also a system update
 * Added basic buttons to increment current stroke and saving that value
-  * Trying to decide how to store current ("temporary") course score and individual holes: AsyncStorage? Object.entries?
+  * Trying to decide how to store current ("temporary") course score and individual holes: AsyncStorage? Object.entries? **Map?**
