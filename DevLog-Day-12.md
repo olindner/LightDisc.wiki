@@ -1,4 +1,7 @@
 * Realizing I really should use SQLite instead of AsyncStorage, adding it to Backlog
 * Added variables:
   * One to calculate total number of holes based on input
-  * Another as an array to store (temporary, local) scores for current course
+  * Another as an array to store scores for current course
+* Now when a hole is tapped, the current number of strokes stored is displayed, else default is 0
+* The Add (stroke) button is used to increment total strokes for the current hole
+* The Save button is used to save the current state of the scoresheet
