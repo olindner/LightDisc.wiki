@@ -5,3 +5,9 @@
 * Tinkered with ScoreComponent display
 * Started researching (early) different IOT device solutions for providing GPS accuracy to discs
   * One competitor/solution is [MeepMeep](https://www.meepmeep.co/)
+    * Basically a startup, with minimal FAQs, instructional guides, or even a white-paper
+    * Only sells MeepMeep tracker as either an individual tracker for $19.99 or five for $89.99
+  * Potential solutions for LightDisc:
+    * AirTags - $25 for one, or $83 for four
+    * Tile (Life360) - $25 for one
+* Learned that AirTags do NOT use GPS but rather Bluetooth and the expansive iPhone user base to support the network
