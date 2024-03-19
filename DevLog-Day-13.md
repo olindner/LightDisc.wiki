@@ -12,4 +12,4 @@
     * Tile (Life360) - $25 for one
 * Learned that _AirTag_, _Tile_, and _SmartTag_ do NOT use GPS but rather Bluetooth and the expansive iPhone user base to support the network
 * Started detailing plans for **Live Tracking** and **Live Creation** Modules, which are the two "reach" goals for the App
-* Found blog article about connecting BLE (Bluetooth Low Energy) device to React Expo app (bookmark created) as reference for Version 2
+* Found [blog article](https://www.spritle.com/blog/react-native-expo-app-gateway-to-connect-and-communicate-with-ble-devices/) about connecting BLE (Bluetooth Low Energy) device to React Expo app as reference for Version 2
