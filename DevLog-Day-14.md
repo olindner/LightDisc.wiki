@@ -3,3 +3,5 @@
 * Have a hacky solution where the MapView display and then I have a negative margin for the buttons so they "creep" back up on the bottom of the page
 * Also added a method to clear AsyncStorage on startup (Utilities) so that it is a clean state on startup
   * Have to debug why it isn't getting initialized to `0` rather than `NaN`
+    * Just an initialization/null check fix
+* Refactoring when MapComponent uses "local" `scoresheet` variable versus reaching out to AsyncStorage as "source of truth"
