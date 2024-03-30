@@ -6,3 +6,4 @@
     * Just an initialization/null check fix
 * Refactoring when MapComponent uses "local" `scoresheet` variable versus reaching out to AsyncStorage as "source of truth"
 * Changed some styling of the buttons (added icon) and coloring
+* Decided to remove the save button (as it was an unintuitive, extra step) and just save to AS on increment
