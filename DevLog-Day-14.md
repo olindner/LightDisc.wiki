@@ -5,3 +5,4 @@
   * Have to debug why it isn't getting initialized to `0` rather than `NaN`
     * Just an initialization/null check fix
 * Refactoring when MapComponent uses "local" `scoresheet` variable versus reaching out to AsyncStorage as "source of truth"
+* Changed some styling of the buttons (added icon) and coloring
