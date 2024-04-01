@@ -1,0 +1,1 @@
+* Added "sum" column to Score Component to total score over all holes
